@@ -1,0 +1,27 @@
+[project]
+name = "gaia-claude-code"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiohttp>=3.12.15",
+    "anthropic>=0.60.0",
+    "claude-code-sdk>=0.0.20",
+    "e2b-code-interpreter>=1.2.1",
+    # "e2b==1.2.0b5",
+    # "e2b-code-interpreter==1.2.0b5",
+    "fastmcp>=2.10.6",
+    "firecrawl-py>=3.0.3",
+    "google-genai>=1.28.0",
+    "markitdown-mcp>=0.0.1a3",
+    "mcp>=1.12.2",
+    "mutagen>=1.47.0",
+    "openai>=1.98.0",
+    "pypdf2>=3.0.1",
+    "requests>=2.32.0",
+    "rich>=14.1.0",
+    "selenium>=4.35.0",
+    "webdriver-manager>=4.0.2",
+    "wikipedia>=1.4.0",
+]
